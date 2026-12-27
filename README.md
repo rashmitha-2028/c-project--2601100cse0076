@@ -23,7 +23,7 @@ Title: Snacks
 Category: Food
 Amount: 250
 Day (1-31): 15
-```
+
 1. Add expense
 2. Check budget
 3. Quit
@@ -32,3 +32,4 @@ Food: spent 250.00, limit 1000.00, left 750.00
 Transport: spent 0.00, limit 500.00, left 500.00
 Study: spent 0.00, limit 800.00, left 800.00
 Personal: spent 0.00, limit 500.00, left 500.00
+```
